@@ -1,0 +1,14 @@
+{
+  "name": "oft-verify",
+  "version": "0.1.0",
+  "description": "Re-run any LayerZero OFT bridge's \"1:1 backed\" claim from finalized chain state.",
+  "type": "module",
+  "license": "MIT",
+  "author": "aiport",
+  "homepage": "https://github.com/aiport-ops/oft-verify",
+  "repository": { "type": "git", "url": "git+https://github.com/aiport-ops/oft-verify.git" },
+  "bin": { "oft-verify": "src/cli.ts" },
+  "scripts": { "verify": "node --experimental-strip-types src/cli.ts" },
+  "engines": { "node": ">=22" },
+  "dependencies": { "viem": "^2.50.4" }
+}
